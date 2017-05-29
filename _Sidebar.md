@@ -1,3 +1,4 @@
 ### Robotics
 * [[Manual for Tank]]
-### Robotics
+### Modules
+* [[32 channel controller]]
