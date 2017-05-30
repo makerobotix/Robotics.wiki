@@ -1,9 +1,9 @@
 # Welcome to the Robotics wiki!
 
 
-Our official site [www.makerobotix.com](http://www.makerobotix.com/).
+Our official shop: [www.makerobotix.com](http://www.makerobotix.com/).
 
-Our mould factory: [www.smaringmould.com](https://www.smaringmould.com/).
+Our manufacture factory: [www.smaringmould.com](https://www.smaringmould.com/).
 
 Skype: makerobotix
 
