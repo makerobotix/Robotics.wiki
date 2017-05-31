@@ -10,3 +10,5 @@ Skype: makerobotix
 WhatsApp: +86-15112256789
 
 Emails:carter@makerobotix.com; info@makerobotix.com
+
+If you want buy some items, please contact me, and I will help you. Thanks!
